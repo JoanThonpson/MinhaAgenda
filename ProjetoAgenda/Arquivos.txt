@@ -1,0 +1,5 @@
+projeto/
+├── login.html          (Tela de login)
+├── agenda.html         (Agenda protegida)
+└── assets/
+    └── style.css       (Opcional)
